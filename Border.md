@@ -5,9 +5,12 @@
 	<meta charset="UTF-8">
 	<title>Document</title>
 	<style>
+	<!-- Este es el mejor sistema para ponerlo, ya que así el archivo pesa menos -->
 		p {
 			border: 2px ridge yellow;
 		}
+---------------------------------------------------------------------------
+
 		img {
 			border:4px Groove blue;
 			background: yellow;
